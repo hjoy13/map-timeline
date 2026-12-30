@@ -183,6 +183,8 @@ After you change the code, run `docker compose build` again.
 
 ## Maps, fonts and licences
 
+The code is under the [MIT licence](LICENSE), so anyone may use, change and share it. The maps and fonts keep their own licences:
+
 - Roads, rails and place names: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors (ODbL), downloaded from [Geofabrik](https://download.geofabrik.de/)
 - Base map: [OpenFreeMap](https://openfreemap.org/) and [OpenMapTiles](https://openmaptiles.org/), drawn with [MapLibre GL JS](https://maplibre.org/)
 - Satellite pictures: [EOxCloudless](https://cloudless.eox.at/) by EOX (contains modified Copernicus Sentinel data 2016), CC BY 4.0

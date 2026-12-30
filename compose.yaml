@@ -1,0 +1,20 @@
+name: timeline-video
+
+services:
+  video:                          # works on any computer: the processor draws the video
+    image: timeline-video
+    build: .
+    init: true
+    shm_size: 2gb
+    volumes:
+      - ${DATA:-..}:/data         # your Timeline files are read from this folder, and the videos are saved in it
+      - cache:/cache              # downloaded maps, kept for the next video
+
+  video-gpu:                      # Linux with an Intel or AMD graphics card: much faster
+    extends:
+      service: video
+    devices:
+      - /dev/dri:/dev/dri
+
+volumes:
+  cache:

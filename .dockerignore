@@ -1,0 +1,6 @@
+# only the program goes into the image, never Timeline files or videos
+*
+!*.py
+!web
+web/node_modules
+**/*.json

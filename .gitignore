@@ -1,0 +1,20 @@
+# private files: never on GitHub
+*.json
+*.mp4
+*.mov
+*.m4v
+*.webm
+*.mkv
+*.mp3
+*.m4a
+*.wav
+*.ogg
+*.flac
+*.aac
+*.opus
+my-settings.txt
+.env
+
+# made while running
+__pycache__/
+node_modules/

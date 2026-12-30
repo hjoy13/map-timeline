@@ -252,5 +252,5 @@ def limit(x, ceil):                                           # look-ahead limit
 raw, G = mix, 10**((-14-loud(mix))/20)
 for _ in range(3):                                            # find the level that lands on -14 LUFS with peaks below -1.6 dBTP; always starting from the untouched mix
     mix = limit(np.tanh(raw*G*.8)/.8, 10**(-1.6/20)); G *= 10**((-14-loud(mix))/20)
-print('   %d bars at %.0f beats per minute, calm parts from bar %s; loudness %.1f LUFS, peak %.1f dB, %.2f s' % (BARS, 240/BAR, ', '.join(map(str, CALMS)) or 'none', loud(mix), 20*np.log10(np.abs(mix).max()), mix.shape[1]/SR))
+print('   %d bars at %.0f beats per minute%s; loudness %.1f LUFS, peak %.1f dB, %.2f s' % (BARS, 240/BAR, ', calm parts from bar '+', '.join(map(str, CALMS)) if CALMS else '', loud(mix), 20*np.log10(np.abs(mix).max()), mix.shape[1]/SR))
 wavfile.write(sys.argv[1], SR, (np.clip(mix.T, -1, 1)*32767 + rng.uniform(-.5, .5, mix.T.shape) + rng.uniform(-.5, .5, mix.T.shape)).round().clip(-32768, 32767).astype(np.int16))

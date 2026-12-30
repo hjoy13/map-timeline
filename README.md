@@ -125,14 +125,16 @@ Older Timeline files from Google Takeout do not work.
 This is optional. Put a text file called `my-settings.txt` next to your Timeline file:
 
 ```
-# extra names on the map: name, latitude, longitude, side of the label ("always" keeps it visible)
+# extra names on the map: name, latitude, longitude, side of the label
+# ("always" keeps the label visible)
 place: Blue Lagoon, 63.8804, -22.4495
 place: Landmannalaugar, 63.9907, -19.0606, left, always
 
-# phones record very little at sea: points of a boat route, from harbour to harbour
+# phones record very little at sea: points of a boat route, harbour to harbour
 boat route: 63.530 -20.120, 63.500 -20.165, 63.465 -20.225, 63.446 -20.268
 
-# fastest real travel on the ground in a country, in km/h (normally 160); faster GPS jumps count as errors
+# fastest real travel on the ground in a country, in km/h (normally 160)
+# (faster GPS jumps count as errors)
 top speed: IS 110
 ```
 
